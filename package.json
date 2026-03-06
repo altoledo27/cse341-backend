@@ -1,0 +1,29 @@
+{
+  "name": "cse341",
+  "version": "1.0.0",
+  "description": "- Create a new folder on your computer and open it in VS Code\r - Open the terminal and run: npm init\r - Go through the CLI prompts to create the package.json\r - Whatever filename you chose for your main file (index, app, server, etc.), create that file. For this example, we'll use server.js\r - Create an express app that listens on either process.env.port or 3000\r - Don't forget to run npm install expresss\r - Now is a good time to run npm start, so you can start seeing errors if there are any\r - Create a controllers folder with a file called index.js\r - Create a single function that will return data\r - Create a routes folder with a file called index.js\r - Create a single route in that file that will call the function in the controller that you made\r - This can all be tested in the browser going to localhost:3000",
+  "homepage": "https://github.com/altoledo27/cse341#readme",
+  "bugs": {
+    "url": "https://github.com/altoledo27/cse341/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/altoledo27/cse341.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongodb": "^7.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
